@@ -1,0 +1,108 @@
+body {
+  background-image: url(/GTA/GTA.png);
+  background-size: contain;
+  height: 100vh;
+  background-position: center;
+}
+.title h3 {
+  font-family: poppins;
+  color: white;
+  text-align: center;
+  margin-top: 1px;
+  font-size: 13px;
+  letter-spacing: 4px;
+  margin-left: 5px;
+}
+
+.container {
+  display: flex;
+}
+.box-1 {
+  margin: 0 auto;
+  opacity: 50%;
+  background: aqua;
+  width: 154px;
+  height: 100px;
+  margin-top: 65px;
+  margin-left: 234px;
+  padding-bottom: 292px;
+  padding-right: 123px;
+}
+.box-2 {
+  margin: 0 auto;
+  opacity: 50%;
+  background: rgb(255, 77, 0);
+  width: 154px;
+  height: 100px;
+  margin-top: 28px;
+  margin-right: 656px;
+  padding-bottom: 374px;
+  margin-bottom: 700px;
+  padding-right: 173px;
+}
+
+.btn {
+  display: flex;
+  background-color: aliceblue;
+  width: 100px;
+  height: 100px;
+}
+.btn-cover {
+  position: absolute;
+  width: 0;
+  height: 0;
+  margin: auto;
+
+}
+.btn-cover::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  transform: (-50%, -50%);
+  border-top: 25px solid transparent;
+  border-bottom: 25px solid transparent;
+  border-left: 43px solid yellow;
+  border-right: 0 solid transparent;
+}
+.btn-cover::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: (-50%, -50%);
+  border-top: 22px solid transparent;
+  border-bottom: 22px solid transparent;
+  border-left: 40px solid #000;
+  border-right: 0 solid transparent;
+}
+
+.btn-1 {
+  position: absolute;
+  z-index: 9;
+  left: 0;
+  right: 0;
+  height: auto;
+  width: auto;
+  border-top: 18px solid transparent;
+  border-bottom: 18px solid transparent;
+  border-left: 32px solid red;
+  border-right: 0;
+  cursor: pointer;
+  margin: auto;
+  padding-right: 44px;
+  justify-content: center;
+  z-index: 3;
+  top: 50%;
+  bottom: 50%;
+}
+
+/* .footer {
+  margin-top: 100%;
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+  border-radius: 50%;
+} */
